@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header id="bosh">
+        <div>
+            <nav>
+                <a href="#bosh">Asosiy mazmunga otish</a>
+            </nav>
+        </div>
+        <p><b>IT academy</b> HTML imtihoni uchun namuna</p>
+        <div>
+            <nav>
+                <a href="index.html">Bosh sahifa</a>
+                <a href="">Kurslar</a>
+                <a href="royhat.html">Royhatdan otish</a>
+                <a href="">Aloqa</a>
+            </nav>
+        </div>
+        <hr>
+    </header>
+    <main id="bosh">
+        <h1>Royxatdan otish</h1>
+        <p>Formani sinash uchun o'ylab topilgan ma'lumotlardan foydalaning. Natija brauzerda ko'rsatiladi. * bilan belgilangan maydonlar majburiy.</p>
+        <form>
+            <fieldset>
+                <legend>Shaxsiy ma'lumotlar</legend>
+                <label for="name" id="name">Ismingiz *</label>
+                <br>
+                <input type="text" id="name" placeholder="Masalan,Adolf" required>
+                <br>
+                <label for="surname" id="surname">Familiyangiz *</label>
+                <br>
+                <input type="text" name="surname" id="surname" placeholder="Masalan,Hitler">
+                <br>
+                <label for="date" id="sana">Tug'ilgan sanangiz</label>
+                <br>
+                <input type="date" name="sana" id="sana">
+                <br>
+                <label for="number" id="yosh">Yoshingiz (10-65)</label>
+                <br>
+                <input type="number" name="yosh" id="yosh" placeholder="18">
+                <fieldset>
+                    <legend>Jinsingiz</legend>
+                    <input type="radio" name="jins" id="erkak" value="erkak">
+                    <label for="erkak" id="erkak" name="jins">Erkak</label>
+                    <br>
+                    <input type="radio" name="jins" id="ayol" value="ayol">
+                    <label for="ayol" name="jins" id="ayol">Ayol</label>
+                </fieldset>
+            </fieldset>
+        </form>
+    </main>    
+</body>
+</html>
