@@ -53,7 +53,86 @@
                     <label for="ayol" name="jins" id="ayol">Ayol</label>
                 </fieldset>
             </fieldset>
+            <fieldset>
+                <legend>
+                    Aloqa ma'lumotlari
+                </legend>
+                <label for="tel" name="tel" id="tel">Telefon raqami*</label>
+                <br>
+                <input type="text" name="tel" id="tel" placeholder="+998 99 999 99 99" required>
+                <br>
+                <label for="email" name="email" id="email">Elektron pochta</label>
+                <br>
+                <input type="email" name="email" id="email" placeholder="example@gmail.com"required>
+                <br>
+                <label for="password" name="parol" id="password">Sinov paroli (kamida 8 belgi)</label>
+                <br>
+                <input type="password" name="parol" id="password" placeholder="Kamida 8 belgi" required>
+                <br>
+                <label for="Portfolio" name="Portfolio" id="portfolio">Telegram yoki portfolio havolasi</label>
+                <br>
+                <input type="url" name="portfolio" id="portfolio" placeholder="https://example.com">
+                <br>
+                <label for="rasm" name="rasm" id="rasm">Profil rasmi</label>
+                <br>
+                <input type="file" name="rasm" id="rasm">
+
+            </fieldset>
+            <fieldset>
+                <legend>
+                    Ta'lim ma'lumotlari
+                </legend>
+                <select name="kurs" id="kurs">
+                    <option value="" disabled selected>Kursni tanlang</option>
+                    <option value="frontend development">frontend development</option>
+                    <option value="python programming">python programming</option>
+                    <option value="graphic design">graphic design</option>
+                </select>
+                <fieldset>
+                    <legend>ta'lim shakli</legend>
+                    <input type="radio" name="shakli" id="ofline">
+                    <label for="ofline">ofline</label>
+                    <br>
+                    <input type="radio" name="shakli" id="online">
+                    <label for="online">online</label>
+                </fieldset>
+                <fieldset>
+                    <legend>dars vaqti</legend>
+                    <select name="vaqt">
+                        <option value="" disabled selected>Dars vaqti tanlanmagan</option>
+                        <option value="9">09:00-11:00</option>
+                        <option value="14">14:00-16:00</option>
+                        <option value="17">17:00-19:00</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Qaysi texnologiyalarni bilasiz </legend>
+                    <input type="checkbox" name="html" id="html">
+                    <label for="HTML">HTML</label>
+                    <br>
+                    <input type="checkbox" name="css" id="css">
+                    <label for="CSS">CSS</label>
+                    <br>
+                    <input type="checkbox" name="" id="">
+                    <label for="java">Java Script</label>
+                    <br>
+                    <input type="checkbox" name="python" id="python">
+                    <label for="python">Python</label>
+                </fieldset>
+                <label for="text"></label>
+            </fieldset>
         </form>
-    </main>    
+    </main> 
+    <footer>
+        <p>© 2026 IT Academy
+         <br>
+            Namuna Muallifi - IT academy oquv loyihsi
+    
+        </p> 
+        <nav>
+            <a href="aloqa.html">Aloqa malumotlari</a>
+            <a href="#bosh">Sahifa boshiga qaytish</a>
+        </nav>       
+    </footer>   
 </body>
 </html>
